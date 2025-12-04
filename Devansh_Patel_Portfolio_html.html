@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devansh Patel - Academic Portfolio</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+        header h1 { font-size: 2.5em; }
+        header .tagline { font-size: 1.2em; font-style: italic; opacity: 0.9; }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            background: #333;
+            padding: 0;
+            margin: 0;
+            flex-wrap: wrap;
+        }
+        nav li { margin: 0; }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 18px;
+            display: block;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+        nav a:hover { background: #667eea; }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        img.profile {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #667eea;
+            box-shadow: 0 0 12px rgba(0,0,0,0.07);
+        }
+        h2 { color: #667eea; margin-top: 35px; border-bottom: 2px solid #667eea; padding-bottom: 8px; }
+        h3 { color: #764ba2; margin-top: 20px; }
+        .section { display: none; }
+        .section.active { display: block; }
+        ul { margin-left: 18px; }
+    </style>
+    <script>
+      function showSection(id) {
+        var sections = document.querySelectorAll('.section');
+        sections.forEach(function(s){ s.classList.remove('active'); });
+        document.getElementById(id).classList.add('active');
+        window.scrollTo(0, 0);
+      }
+      window.onload = function() { showSection('cover'); }
+    </script>
+</head>
+<body>
+
+<header>
+    <h1>Devansh Patel</h1>
+    <div style="margin: 20px;">
+        <img src="devanshprofilephoto.jpeg"
+             alt="Devansh Patel - Profile Photo"
+             class="profile">
+    </div>
+    <div class="tagline">
+        "Transforming Ideas into Scalable Solutions Through Innovation and Continuous Learning"
+    </div>
+    <div style="margin-top:20px;">
+        Roll Number: 23BCP231 | B.Tech in Computer Engineering | PDEU, Gandhinagar | CGPA: 9.12
+    </div>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#" onclick="showSection('cover')">Cover</a></li>
+    <li><a href="#" onclick="showSection('intro')">Introduction</a></li>
+    <li><a href="#" onclick="showSection('cv')">Resume/CV</a></li>
+    <li><a href="#" onclick="showSection('projects')">Projects</a></li>
+    <li><a href="#" onclick="showSection('skills')">Skills</a></li>
+    <li><a href="#" onclick="showSection('leadership')">Leadership</a></li>
+    <li><a href="#" onclick="showSection('ethics')">Ethics</a></li>
+    <li><a href="#" onclick="showSection('future')">Future</a></li>
+    <li><a href="#" onclick="showSection('conclusion')">Conclusion</a></li>
+    <li><a href="#" onclick="showSection('testimonials')">Testimonials</a></li>
+  </ul>
+</nav>
+
+<div id="cover" class="section active">
+  <div class="container" style="text-align:center;">
+    <h2>Academic Portfolio</h2>
+    <p><b>Name:</b> Devansh Patel</p>
+    <p><b>Program:</b> B.Tech Computer Engineering</p>
+    <p><b>Institution:</b> PDEU, Gandhinagar</p>
+    <p><b>CGPA:</b> 9.12</p>
+    <p><b>Submission Date:</b> November 16, 2025</p>
+    <p>"Transforming Ideas into Scalable Solutions Through Innovation and Continuous Learning"</p>
+  </div>
+</div>
+
+<div id="intro" class="section">
+  <div class="container">
+    <h2>Introduction & Learning Philosophy</h2>
+    <p>My journey in computer engineering is guided by curiosity, practical problem‑solving, teamwork, and a commitment to ethical, impactful technology.</p>
+    <p>I strive to connect theory with real‑world applications, whether in software, systems, or leadership in campus clubs.</p>
+    <p>Key values: integrity, empathy, resilience, and continuous learning.</p>
+  </div>
+</div>
+
+<div id="cv" class="section">
+  <div class="container">
+    <h2>Resume / CV</h2>
+    <h3>Education</h3>
+    <ul>
+      <li>B.Tech in Computer Engineering – PDEU, Gandhinagar (2023–Present), CGPA: 9.12</li>
+      <li>Class 12 – Passed (Science stream)</li>
+      <li>PDEU Scholarship – Top 20</li>
+    </ul>
+
+    <h3>Work Experience / Internships</h3>
+    <h4>TCS – Software Engineering Intern (Ahmedabad, 11/11/2022 – 13/11/2025)</h4>
+    <ul>
+      <li>Collaborated with a team of developers to design and implement software solutions.</li>
+      <li>Optimized existing code, improving performance by 20%.</li>
+      <li>Participated in daily stand‑ups and Agile development processes.</li>
+      <li>Developed a feature that improved user engagement by 15%.</li>
+    </ul>
+
+    <h4>Cisco – Embedded Systems Intern (Gandhinagar, 10/11/2021 – 11/11/2022)</h4>
+    <ul>
+      <li>Worked on firmware for embedded devices and systems.</li>
+      <li>Conducted testing and validation to meet industry standards.</li>
+      <li>Collaborated with cross‑functional teams for hardware‑software integration.</li>
+      <li>Created a testing protocol that reduced testing time by 30%.</li>
+    </ul>
+
+    <h4>Amazon – IT Support Technician (Surat, 08/10/2020 – 10/11/2021)</h4>
+    <ul>
+      <li>Provided technical support, resolving hardware and software issues.</li>
+      <li>Maintained computer labs and ensured system uptime.</li>
+      <li>Trained new users on software tools and systems.</li>
+      <li>Improved user satisfaction and reduced training time by 25%.</li>
+    </ul>
+  </div>
+</div>
+
+<div id="projects" class="section">
+  <div class="container">
+    <h2>Interdisciplinary Projects & Research</h2>
+
+    <h3>Smart Inventory Management System</h3>
+    <p><b>Technologies:</b> Python, Flask, SQLAlchemy, SQLite, HTML/CSS, Bootstrap</p>
+    <p>Developed a web‑based inventory tool automating stock tracking, low‑stock alerts, and purchase order generation with role‑based authentication and real‑time dashboard analytics. Resulted in about 40% faster stock audits and fewer manual errors.</p>
+
+    <h3>Real‑Time Chat Application</h3>
+    <p><b>Technologies:</b> Node.js, Express.js, Socket.io, Redis, JavaScript</p>
+    <p>Built a scalable chat platform supporting group chats, typing indicators, and message persistence with JWT‑based authentication. Achieved sub‑100ms latency in tests with 500+ concurrent users.</p>
+  </div>
+</div>
+
+<div id="skills" class="section">
+  <div class="container">
+    <h2>Advanced Skill Development & Mastery</h2>
+
+    <h3>Technical Skills</h3>
+    <ul>
+      <li>Programming: Python, Java, C++, JavaScript</li>
+      <li>Web & App: HTML/CSS, React.js, Node.js, Flask</li>
+      <li>Databases & Tools: MySQL, PostgreSQL, MongoDB, Git, Docker, VS Code</li>
+      <li>Data Science & ML: Pandas, NumPy, Scikit‑learn, Matplotlib, TensorFlow</li>
+    </ul>
+
+    <h3>Soft Skills</h3>
+    <ul>
+      <li>Problem‑solving and analytical thinking</li>
+      <li>Effective communication and teamwork</li>
+      <li>Time management and adaptability</li>
+      <li>Leadership and project coordination</li>
+    </ul>
+
+    <h3>Certifications</h3>
+    <ul>
+      <li>Certified Python Developer</li>
+      <li>AWS Cloud Practitioner (or equivalent)</li>
+      <li>Data Science & Machine Learning Certificate (Coursera/edX/Udemy)</li>
+    </ul>
+  </div>
+</div>
+
+<div id="leadership" class="section">
+  <div class="container">
+    <h2>Collaborative & Leadership Experiences</h2>
+    <ul>
+      <li>Coding Club President/Member – Organized hackathons, workshops, and mentoring sessions.</li>
+      <li>Capstone Project Team Lead – Led a 4–5 member team, ensured deadlines and code quality.</li>
+      <li>Achievements – 1st place in university hackathon; project published on GitHub with 500+ stars/forks; recognized for collaboration on cross‑functional projects.</li>
+    </ul>
+  </div>
+</div>
+
+<div id="ethics" class="section">
+  <div class="container">
+    <h2>Global Awareness & Ethical Considerations</h2>
+    <ul>
+      <li>Sustainable Technology Solutions – Designed a water‑management monitoring system for rural communities.</li>
+      <li>Data Ethics – Worked on privacy‑preserving algorithms and studied AI bias in predictive models.</li>
+      <li>Social‑Impact Hackathons – Built applications focused on healthcare access and environmental sustainability.</li>
+    </ul>
+  </div>
+</div>
+
+<div id="future" class="section">
+  <div class="container">
+    <h2>Future Aspirations & Professional Development</h2>
+    <ul>
+      <li>Short‑term: Secure software‑engineering role; deepen full‑stack and cloud expertise.</li>
+      <li>Long‑term: Pursue higher studies and move towards tech lead/architect or entrepreneurship.</li>
+      <li>Continuous improvement: Online courses, conferences, open‑source contributions, and regularly updating this portfolio.</li>
+    </ul>
+  </div>
+</div>
+
+<div id="conclusion" class="section">
+  <div class="container">
+    <h2>Conclusion & Self‑Assessment</h2>
+    <h3>SWOT Analysis</h3>
+    <ul>
+      <li><b>Strengths:</b> Strong technical base, real‑world experience, leadership, ethics.</li>
+      <li><b>Weaknesses:</b> Limited experience with very large‑scale systems; need deeper theory.</li>
+      <li><b>Opportunities:</b> Growth in AI, data, and cloud; tech‑for‑good initiatives.</li>
+      <li><b>Threats:</b> Rapid tech change and global competition.</li>
+    </ul>
+  </div>
+</div>
+
+<div id="testimonials" class="section">
+  <div class="container">
+    <h2>Testimonials & Contact</h2>
+    <ul>
+      <li>"Devansh shows excellent technical and problem‑solving skills." – TCS Supervisor</li>
+      <li>"Strong embedded‑systems understanding and teamwork." – Cisco Mentor</li>
+      <li>"Great initiative and support quality." – Amazon Lead</li>
+      <li>"Academically strong with ethical awareness." – PDEU Faculty</li>
+    </ul>
+    <h3>Contact Information</h3>
+    <ul>
+      <li>Email: yourname@example.com</li>
+      <li>LinkedIn: linkedin.com/in/yourname</li>
+      <li>GitHub: github.com/yourusername</li>
+      <li>Phone: +91 (XXX) XXXX‑XXXX</li>
+    </ul>
+  </div>
+</div>
+
+<footer style="text-align:center; margin-top:40px; padding:18px; background:#333; color:#fff;">
+    &copy; 2025 Devansh Patel. Academic Portfolio.
+</footer>
+
+</body>
+</html>
